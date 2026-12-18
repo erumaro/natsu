@@ -2,7 +2,7 @@
 
 import { Section } from '../layout/Section'
 import { Heading } from '../layout/Heading'
-import { useTheme } from '../../hooks/useTheme'
+import { useTheme } from '@/providers/Theme'
 import { focusHashTarget } from '../../utils/anchorFocus'
 import { site } from '../../content/site'
 
@@ -19,10 +19,16 @@ interface HeroProps {
 }
 
 export function ThemeToggle() {
-  const { theme, toggleTheme } = useTheme()
+  const { setTheme } = useTheme()
+
+  const toggleTheme = () => {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark'
+    setTheme(isDark ? 'light' : 'dark')
+  }
 
   return (
     <button
+      type="button"
       onClick={toggleTheme}
       className="
         rounded-md border border-neutral-200
@@ -34,9 +40,10 @@ export function ThemeToggle() {
         focus-visible:ring-falun-600
         focus-visible:ring-offset-2
       "
-      aria-label="Växla färgläge"
     >
-      {theme === 'dark' ? 'Ljust läge' : 'Mörkt läge'}
+      {/* Label follows data-theme via CSS so it is correct before hydration. */}
+      <span className="dark:hidden">Mörkt läge</span>
+      <span className="hidden dark:inline">Ljust läge</span>
     </button>
   )
 }
