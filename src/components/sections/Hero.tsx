@@ -29,7 +29,6 @@ export function ThemeToggle() {
         px-3 py-2 text-sm
         transition-colors
         hover:bg-neutral-50
-        dark:border-neutral-700 dark:hover:bg-neutral-800
         focus-visible:outline-none
         focus-visible:ring-2
         focus-visible:ring-falun-600
@@ -61,12 +60,12 @@ export function Hero({ data }: HeroProps) {
       <Heading level={1}>{heroData.title}</Heading>
 
       {/* Intro */}
-      <p className="mt-5 max-w-prose text-lg text-neutral-700 dark:text-neutral-300">
+      <p className="mt-5 max-w-prose text-lg text-neutral-700">
         {heroData.intro}
       </p>
 
       {/* Stack */}
-      <p className="mt-5 text-sm text-neutral-500 dark:text-neutral-400">
+      <p className="mt-5 text-sm text-neutral-500">
         {stackItems.join(' · ')}
       </p>
 
@@ -101,7 +100,6 @@ export function Hero({ data }: HeroProps) {
             rounded-lg border border-neutral-200
             px-6 py-3
             hover:bg-neutral-50
-            dark:border-neutral-700 dark:hover:bg-neutral-800
             focus-visible:outline-none
             focus-visible:ring-2
             focus-visible:ring-falun-600

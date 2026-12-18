@@ -60,6 +60,7 @@
     --color-neutral-300: #d4d4d4;
     --color-neutral-400: #a3a3a3;
     --color-neutral-500: #6b6b6b;
+    --color-neutral-600: #525252;
     --color-neutral-700: #3f3f3f;
     --color-neutral-800: #262626;
     --color-neutral-900: #111111;
@@ -104,12 +105,14 @@
     --color-neutral-300: #3f3f3f;
     --color-neutral-400: #737373;
     --color-neutral-500: #9a9a9a;
+    --color-neutral-600: #b3b3b3;
     --color-neutral-700: #d1d1d1;
     --color-neutral-800: #e5e5e5;
     --color-neutral-900: #f5f5f5;
 
-    --color-falun-600: #b83227;
-    --color-falun-700: #d6453a;
+    /* Must keep >= 4.5:1 against neutral-50 as text and against neutral-0 text on top. */
+    --color-falun-600: #e8685d;
+    --color-falun-700: #f07a70;
   }
 }
 

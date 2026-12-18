@@ -58,13 +58,13 @@ export function Footer({ data }: FooterProps) {
       as="footer"
       muted
       className="bg-neutral-50 border-t border-neutral-200
-      dark:bg-neutral-950 dark:border-neutral-800"
+      dark:bg-neutral-950"
     >
       <div className="grid gap-12 md:grid-cols-2">
         <div>
           <Heading level={3}>{data?.contactHeading || footer.contactHeading}</Heading>
 
-          <address className="mt-5 not-italic text-neutral-700 dark:text-neutral-300 space-y-2">
+          <address className="mt-5 not-italic text-neutral-700 space-y-2">
             <p>
               {emailHref ? (
                 <a href={emailHref} className={linkClassName}>
@@ -102,19 +102,19 @@ export function Footer({ data }: FooterProps) {
             {data?.accessibilityHeading || footer.accessibilityHeading}
           </Heading>
 
-          <p className="mt-5 text-neutral-700 dark:text-neutral-300 max-w-prose">
+          <p className="mt-5 text-neutral-700 max-w-prose">
             {data?.accessibilityText || footer.accessibilityText}
           </p>
 
           {(data?.accessibilityNote || footer.accessibilityNote) && (
-            <p className="mt-4 text-sm text-neutral-500 dark:text-neutral-400">
+            <p className="mt-4 text-sm text-neutral-500">
               {data?.accessibilityNote || footer.accessibilityNote}
             </p>
           )}
         </div>
       </div>
 
-      <div className="my-14 h-px bg-neutral-200 dark:bg-neutral-800" />
+      <div className="my-14 h-px bg-neutral-200" />
 
       <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
         <div className="text-center md:text-left text-neutral-600 space-y-1">
@@ -128,7 +128,7 @@ export function Footer({ data }: FooterProps) {
 
         {(data?.builtWith || footer.builtWith) && (
           <div className="text-center md:text-right text-neutral-500">
-            <span className="opacity-80">{data?.builtWith || footer.builtWith}</span>
+            <span>{data?.builtWith || footer.builtWith}</span>
           </div>
         )}
       </div>

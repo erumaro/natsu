@@ -64,7 +64,7 @@ export default async function CVPage({ params }: Args) {
         <nav aria-label={labels.document} className="flex flex-wrap items-center gap-x-6 gap-y-3">
           <a
             href={`/cv/${lang}/pdf`}
-            className="rounded-md bg-neutral-900 px-4 py-2 font-medium text-white underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
+            className="rounded-md bg-neutral-900 px-4 py-2 font-medium text-neutral-0 underline-offset-4 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2"
           >
             {labels.downloadPdf}
           </a>

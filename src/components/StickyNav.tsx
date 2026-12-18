@@ -66,8 +66,8 @@ export default function StickyNav() {
                   transition-colors
                   ${
                     active === id
-                      ? 'text-neutral-900 dark:text-white'
-                      : 'text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white'
+                      ? 'text-neutral-900'
+                      : 'text-neutral-500 hover:text-neutral-900'
                   }
                 `}
                 aria-current={active === id ? 'true' : undefined}

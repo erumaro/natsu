@@ -29,14 +29,14 @@ export function Contact({ data, fallbackEmail }: ContactProps) {
       </Heading>
 
       {intro && (
-        <p className="mt-5 max-w-prose text-neutral-700 dark:text-neutral-300">{intro}</p>
+        <p className="mt-5 max-w-prose text-neutral-700">{intro}</p>
       )}
 
       <div className="mt-10">
         {data?.form ? (
           <ContactForm form={data.form} />
         ) : (
-          <p className="max-w-prose text-neutral-700 dark:text-neutral-300">
+          <p className="max-w-prose text-neutral-700">
             {site.contact.unavailable}{' '}
             {emailHref ? (
               <a

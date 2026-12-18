@@ -24,16 +24,15 @@ export type PublicContactForm = {
 }
 
 const controlClassName = `
-  mt-2 w-full rounded-lg border border-neutral-200 bg-white px-4 py-3
+  mt-2 w-full rounded-lg border border-neutral-500 bg-neutral-0 px-4 py-3
   text-neutral-900
-  dark:border-neutral-700 dark:bg-neutral-900 dark:text-neutral-100
   focus-visible:outline-none
   focus-visible:ring-2
   focus-visible:ring-falun-600
   focus-visible:ring-offset-2
 `
 
-const labelClassName = 'block text-sm font-medium text-neutral-900 dark:text-neutral-100'
+const labelClassName = 'block text-sm font-medium text-neutral-900'
 
 function lexicalPlainText(data: unknown): string {
   if (!data || typeof data !== 'object' || !('root' in data)) return ''
@@ -270,7 +269,7 @@ export function ContactForm({ form }: { form: PublicContactForm }) {
     return (
       <div ref={statusRef} tabIndex={-1} role="status" className="max-w-prose focus:outline-none">
         <Heading level={3}>Meddelandet är skickat</Heading>
-        <p className="mt-4 text-neutral-700 dark:text-neutral-300">{confirmation}</p>
+        <p className="mt-4 text-neutral-700">{confirmation}</p>
       </div>
     )
   }
@@ -284,7 +283,7 @@ export function ContactForm({ form }: { form: PublicContactForm }) {
             if (!message) return null
 
             return (
-              <p key={field.id || index} className="w-full text-neutral-700 dark:text-neutral-300">
+              <p key={field.id || index} className="w-full text-neutral-700">
                 {message}
               </p>
             )
@@ -376,7 +375,7 @@ function FormControl({
   if (field.blockType === 'checkbox') {
     return (
       <>
-        <label htmlFor={id} className="flex items-start gap-3 text-sm text-neutral-800 dark:text-neutral-200">
+        <label htmlFor={id} className="flex items-start gap-3 text-sm text-neutral-800">
           <input
             {...register(name, {
               required: required ? 'Bekräfta det här valet.' : false,
